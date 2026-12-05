@@ -1,0 +1,111 @@
+﻿Employee_ID,Department,Job_Level,Tenure_Years,Annual_Base_Salary_CAD,Performance_Rating,Employment_Type
+CP001,Sales,Senior,0.5,99800,2.8,Full-time
+CP002,Sales,Entry,4.6,47200,2.7,Full-time
+CP003,Human Resources,Intermediate,1.6,70900,4.1,Full-time
+CP004,Finance,Intermediate,3.8,79700,2.7,Full-time
+CP005,Sales,Intermediate,9.9,78300,3.4,Full-time
+CP006,Human Resources,Intermediate,3.8,67400,4.3,Full-time
+CP007,IT,Entry,10.7,75100,4.6,Full-time
+CP008,Customer Service,Senior,1.1,97300,4.5,Full-time
+CP009,Operations,Entry,1.6,36400,4.1,Full-time
+CP010,Finance,Entry,8.3,52300,2.2,Full-time
+CP011,Customer Service,Senior,6,100000,4.2,Full-time
+CP012,Finance,Intermediate,6.8,75500,3.4,Full-time
+CP013,IT,Intermediate,13.2,102700,2.7,Full-time
+CP014,Sales,Intermediate,6.6,74300,3.4,Full-time
+CP015,Operations,Entry,13.9,60300,4.2,Full-time
+CP016,Finance,Entry,,52900,3.4,Full-time
+CP017,Human Resources,Senior,10.8,100700,3.9,Full-time
+CP018,Sales,Intermediate,11.7,80100,3.6,Full-time
+CP019,Sales,Entry,10.6,66000,3,Full-time
+CP020,Customer Service,Intermediate,4.6,67900,3,Full-time
+CP021,IT,Intermediate,1.9,77800,4.9,Full-time
+CP022,IT,Intermediate,13.8,82000,4.5,Full-time
+CP023,Sales,Senior,2,110300,3.9,Full-time
+CP024,Sales,Entry,13,59200,3.3,Full-time
+CP025,Customer Service,Intermediate,0.8,66700,4.2,Full-time
+CP026,Customer Service,Entry,11.3,52700,4.2,Full-time
+CP027,IT,Entry,11.6,74300,4.2,Full-time
+CP028,Human Resources,Intermediate,7.2,76300,4,Full-time
+CP029,Operations,Entry,4.9,34900,4,Full-time
+CP030,Customer Service,Entry,6.4,53600,2.8,Full-time
+CP031,Customer Service,Intermediate,1.9,69100,,Full-time
+CP032,Operations,Senior,8,102100,3.9,Full-time
+CP033,Operations,Intermediate,12.4,75000,3.4,Full-time
+CP034,Operations,Intermediate,1.5,68400,3.4,Full-time
+CP035,Operations,Intermediate,10.5,82300,4.8,Full-time
+CP036,Customer Service,Intermediate,1.1,62600,3.5,Full-time
+CP037,Sales,Senior,5.2,103200,4.4,Full-time
+CP038,IT,Intermediate,6.5,80600,3.5,Full-time
+CP039,Human Resources,Entry,12.7,61700,4.1,Full-time
+CP040,Operations,Intermediate,6.4,67700,3,Full-time
+CP041,Sales,Entry,6.3,53400,3.8,Full-time
+CP042,Operations,Senior,6.2,109400,3.7,Full-time
+CP043,IT,Intermediate,4.7,83600,3.4,Full-time
+CP044,IT,Entry,7.4,61800,2.9,Full-time
+CP045,Human Resources,Intermediate,6.1,75200,3,Full-time
+CP046,Finance,Intermediate,6.7,76800,3.1,Full-time
+CP047,IT,Intermediate,5.7,93100,3.3,Full-time
+CP048,IT,Senior,11.7,124600,3.6,Full-time
+CP049,Sales,Entry,0.5,41300,4.4,Full-time
+CP050,Customer Service,Entry,4.1,52100,3.6,Full-time
+CP051,Operations,Intermediate,1,61300,3.7,Full-time
+CP052,Customer Service,Intermediate,6.3,75300,3,Full-time
+CP053,Customer Service,Intermediate,7.2,73900,3.5,Full-time
+CP054,Human Resources,Entry,11.4,65800,2.5,Full-time
+CP055,IT,Entry,3.1,64500,4.7,Full-time
+CP056,IT,Entry,9.2,63100,3.5,Full-time
+CP057,Customer Service,Intermediate,11.1,70300,3,Full-time
+CP058,Human Resources,Senior,12.5,112000,2.5,Full-time
+CP059,Sales,Senior,,102400,2.3,Full-time
+CP060,Operations,Intermediate,13.5,74400,3.2,Full-time
+CP061,Customer Service,Intermediate,9.9,83200,3.9,Full-time
+CP062,Sales,Entry,9.1,59400,3.7,Full-time
+CP063,IT,Senior,10.1,108600,4.3,Full-time
+CP064,IT,Entry,9.9,64100,3.1,Full-time
+CP065,Operations,Intermediate,5.9,62300,4,Full-time
+CP066,IT,Intermediate,9.7,77500,3.3,Full-time
+CP067,Sales,Entry,3.2,45600,3.6,Full-time
+CP068,IT,Entry,12.5,79300,3.1,Full-time
+CP069,Operations,Intermediate,10.7,87700,2.6,Full-time
+CP070,Customer Service,Entry,10.9,54200,2.8,Full-time
+CP071,Customer Service,Senior,11.9,101300,4.1,Full-time
+CP072,Operations,Entry,12.9,61700,3.8,Full-time
+CP073,Sales,Entry,10.5,63500,4,Full-time
+CP074,Human Resources,Senior,8.5,97600,3.7,Full-time
+CP075,Human Resources,Entry,1.4,31900,4.2,Full-time
+CP076,IT,Intermediate,5.5,77100,4,Full-time
+CP077,Customer Service,Entry,11.7,51300,,Full-time
+CP078,Customer Service,Senior,7.6,103800,3.2,Full-time
+CP079,Human Resources,Entry,4.5,56300,4.3,Full-time
+CP080,Human Resources,Entry,8.2,65400,3.5,Full-time
+CP081,Customer Service,Senior,10.7,104700,4.3,Full-time
+CP082,Operations,Entry,4.2,41800,4.2,Full-time
+CP083,Customer Service,Entry,3.2,35700,3.7,Full-time
+CP084,Operations,Intermediate,3.8,65600,2.4,Full-time
+CP085,,Senior,6.5,94900,3.4,Full-time
+CP086,Sales,Senior,1.3,115900,2.8,Full-time
+CP087,Customer Service,Intermediate,11.9,73700,3.1,Full-time
+CP088,Operations,Senior,3.4,94000,2.9,Full-time
+CP089,IT,Entry,10.3,63600,4.2,Full-time
+CP090,IT,Entry,12.8,73600,4.1,Full-time
+CP091,Operations,Senior,12.2,104000,2.3,Full-time
+CP092,Sales,Intermediate,5.4,64500,4,Full-time
+CP093,IT,Intermediate,8.9,93800,3.5,Full-time
+CP094,Finance,Entry,5,60300,3.3,Full-time
+CP095,Operations,Senior,6.6,105600,3.8,Full-time
+CP096,Human Resources,Senior,11.7,89400,2.6,Full-time
+CP097,Sales,Senior,5.4,106900,2.6,Full-time
+CP098,Sales,Entry,3.1,52400,2.3,Full-time
+CP099,Sales,Entry,13.7,59300,3,Full-time
+CP100,Operations,Intermediate,9.2,82100,3,Full-time
+CP101,IT,Intermediate,4.2,84500,2.9,Full-time
+CP102,Finance,Senior,13.1,110700,3.9,Full-time
+CP103,Operations,Entry,,62500,4.3,Full-time
+CP104,Sales,Intermediate,13.9,87400,4,Full-time
+CP105,Human Resources,Entry,8.8,62100,3.8,Full-time
+CP106,Finance,Intermediate,11.2,75200,4,Full-time
+CP107,IT,Entry,4.5,62800,3,Full-time
+CP108,Operations,Senior,11.5,107600,4.4,Full-time
+CP109,Human Resources,Entry,9.6,51000,4.7,Full-time
+CP110,Sales,Entry,3.3,53600,2.6,Full-time
