@@ -1,0 +1,42 @@
+Employee_ID,Department,Job_Level,Tenure_Years,Salary
+E001,Finance,L2,6.7,70000
+E002,Human Resources,L2,1.5,66000
+E003,Human Resources,L4,9.4,101000
+E004,IT,L3,3.8,78500
+E005,IT,L2,3.7,68000
+E006,Human Resources,L1,2.5,51000
+E007,Finance,L3,1.3,77500
+E008,Customer Service,L2,10.1,72500
+E009,HR,L2,7.9,70500
+E010,IT,L4,3.1,95000
+E011,Human Resources,L3,3.4,77500
+E012,Finance,L3,6,79500
+E013,Operations,L1,5.1,57000
+E014,Finance,L4,3.7,98000
+E015,IT,L2,6.2,63500
+E016,Finance,L3,4.5,79000
+E017,Finance,L1,3.7,54000
+E018,Finance,L3,1.1,76000
+E019,IT,L1,2.8,50500
+E020,Operations,L2,10,67000
+E021,Operations,L3,6.3,81000
+E022,Operations,L4,3.9,97000
+E023,IT,L1,9,56000
+E024,IT,L3,4.8,79500
+E025,Finance,L2,0.6,63000
+E026,Human Resources,L2,0.9,59500
+E027,IT,L2,8.2,67500
+E028,IT,L1,2.9,54000
+E029,Finance,L2,2.3,66000
+E030,Customer Service,L3,2,75500
+E031,Customer Service,L4,11.7,101500
+E032,Finance,L3,7,84500
+E033,Customer Service,L1,11.2,61000
+E034,Sales,L1,10,59500
+E035,Human Resources,L3,6.9,79500
+E036,Customer Service,L1,9.7,55500
+E037,Finance,L1,11.5,61500
+E038,Customer Service,L2,10.4,72000
+E039,Finance,L2,11,73500
+E040,Sales,L3,3.3,77500
+E017,Finance,L1,3.7,54000
